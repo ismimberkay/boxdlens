@@ -2,14 +2,16 @@
 
 [![React + TypeScript](https://img.shields.io/badge/React%2018-TypeScript%205-3178C6?style=flat-square)](#features)
 [![Local-Only](https://img.shields.io/badge/Architecture-Local--Only-00e054?style=flat-square)](#data--privacy)
-[![Version](https://img.shields.io/badge/Version-1.0.0-40bcf4?style=flat-square)](#scripts--development)
+[![Version](https://img.shields.io/badge/Version-1.0.0-40bcf4?style=flat-square)](https://github.com/ismimberkay/boxdlens/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-ff8000?style=flat-square)](#license)
+
+**Live App:** [https://ismimberkay.github.io/boxdlens/](https://ismimberkay.github.io/boxdlens/)
 
 **A client-side Letterboxd analytics dashboard that turns your official ZIP or CSV export into viewing heatmaps, habit charts, a world cinema map, and shareable PNG recap cards—processed entirely in your browser.**
 
 Built with **React 18**, **TypeScript**, **Vite 6**, **Tailwind CSS**, **Recharts**, **d3-geo**, **JSZip**, and **PapaParse**, BoxdLens runs as a static single-page app with no backend server. All CSV parsing, metric computation, choropleth projection, and Canvas PNG rendering happen locally on your device; the only outbound network calls are optional TMDB API lookups when you supply your own personal TMDB key.
 
-> **Quick Start:** Run `npm install && npm run dev`, open the local URL, and click **Explore Demo** (199 pre-enriched films) or drop your Letterboxd `.zip` export directly onto the upload zone.
+> **Quick Start:** Open the [**Live App**](https://ismimberkay.github.io/boxdlens/) directly in your browser (or run `npm install && npm run dev` locally), then click **Explore Demo** (199 pre-enriched films) or drop your Letterboxd `.zip` export directly onto the upload zone.
 
 ---
 
@@ -110,7 +112,8 @@ The test suite in `src/__tests__/boxdlens.test.ts` covers CSV/ZIP ingestion, wat
 <summary><strong>Project Structure</strong></summary>
 
 ```text
-BoxdLens/
+boxdlens/
+├── public/og-image.png                  # 1200×630 OpenGraph / Twitter social preview card
 ├── index.html                           # SPA entry point and metadata
 ├── vite.config.ts                       # Vite 6 config with manual vendor chunking
 ├── tailwind.config.js                   # Tailwind CSS 3 theme tokens
