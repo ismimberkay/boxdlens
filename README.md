@@ -5,6 +5,11 @@
 [![Version](https://img.shields.io/badge/Version-1.0.0-40bcf4?style=flat-square)](https://github.com/ismimberkay/boxdlens/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-ff8000?style=flat-square)](#license)
 
+<p align="center">
+  <a href="https://berkaymanci.cloud/"><img src="https://img.shields.io/badge/WEB-berkaymanci.cloud-0F172A?style=for-the-badge&labelColor=1E293B" alt="berkaymanci.cloud" /></a>
+  <a href="mailto:contact@berkaymanci.cloud"><img src="https://img.shields.io/badge/MAIL-contact%40berkaymanci.cloud-2563EB?style=for-the-badge&labelColor=1E293B" alt="contact@berkaymanci.cloud" /></a>
+</p>
+
 **Live App:** [https://ismimberkay.github.io/boxdlens/](https://ismimberkay.github.io/boxdlens/)
 
 **A client-side Letterboxd analytics dashboard that turns your official ZIP or CSV export into viewing heatmaps, habit charts, a world cinema map, and shareable PNG recap cards—processed entirely in your browser.**
@@ -173,7 +178,3 @@ BoxdLens builds to a pure static bundle in `dist/` with relative `./` asset path
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
----
-
-[berkaymanci.cloud](https://berkaymanci.cloud/)
