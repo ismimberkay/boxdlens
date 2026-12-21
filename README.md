@@ -173,3 +173,7 @@ BoxdLens builds to a pure static bundle in `dist/` with relative `./` asset path
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+[berkaymanci.cloud](https://berkaymanci.cloud/)
